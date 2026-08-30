@@ -1,2 +1,2 @@
 # Data-structures
-This contains all my leetcode pronlems solutions 
+This contains all my leetcode problems solutions 
